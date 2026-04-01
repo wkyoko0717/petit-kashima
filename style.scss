@@ -675,7 +675,7 @@ address {
   // Photo area
   &__photo-area {
     position: absolute;
-    right: 0;
+    right: 10%;
     bottom: 0;
     top: 80px;
     width: 46%;
@@ -2378,7 +2378,7 @@ address {
   box-shadow:
     0 4px 24px rgba(0, 0, 0, 0.35),
     inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  opacity: 0.5;
+  opacity: 0.25;
 
   // ── 微妙な紙テクスチャ風オーバーレイ
   &::before {
@@ -2433,6 +2433,8 @@ address {
     top: 10%;
     right: 2%;
     transform: rotate(2deg);
+
+    display: none;
   }
 }
 
@@ -2465,6 +2467,8 @@ address {
   @media (max-width: 767px) {
     // display: none;
     right: 50%;
+
+    display: none;
   }
 }
 
@@ -2481,10 +2485,14 @@ address {
     bottom: 20%;
     left: 60%;
     transform: translateX(-50%) rotate(0deg);
+
+    display: none;
   }
 
   @media (max-width: 480px) {
     width: 180px;
+
+    display: none;
   }
 }
 
@@ -2497,7 +2505,7 @@ address {
   animation: npFloat3 13s ease-in-out infinite;
 
   @media (max-width: 767px) {
-    right: 10%;
+    right: -8%;
     top: 40%;
     width: 185px;
   }

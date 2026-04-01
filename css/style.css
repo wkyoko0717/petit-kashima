@@ -507,7 +507,7 @@ address {
 }
 .hero__photo-area {
   position: absolute;
-  right: 0;
+  right: 10%;
   bottom: 0;
   top: 80px;
   width: 46%;
@@ -1909,7 +1909,7 @@ address {
   overflow: hidden;
   pointer-events: none;
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  opacity: 0.5;
+  opacity: 0.25;
 }
 .np-fragment::before {
   content: "";
@@ -1947,6 +1947,7 @@ address {
     top: 10%;
     right: 2%;
     transform: rotate(2deg);
+    display: none;
   }
 }
 
@@ -1975,6 +1976,7 @@ address {
 @media (max-width: 767px) {
   .np-fragment--d {
     right: 50%;
+    display: none;
   }
 }
 
@@ -1991,11 +1993,13 @@ address {
     bottom: 20%;
     left: 60%;
     transform: translateX(-50%) rotate(0deg);
+    display: none;
   }
 }
 @media (max-width: 480px) {
   .np-fragment--e {
     width: 180px;
+    display: none;
   }
 }
 
@@ -2009,7 +2013,7 @@ address {
 }
 @media (max-width: 767px) {
   .np-fragment--f {
-    right: 10%;
+    right: -8%;
     top: 40%;
     width: 185px;
   }
